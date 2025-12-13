@@ -1,0 +1,47 @@
+#Install dependency
+pip3 install -r requirements.txt
+fastapi==0.110.0
+uvicorn==0.29.0
+python-multipart==0.0.9
+pydantic==2.7.0
+streamlit==1.32.0
+faiss-cpu==1.7.4
+sentence-transformers==2.6.0
+transformers==4.38.0
+huggingface-hub==0.20.0
+numpy==1.26.4
+scipy==1.12.0
+tqdm==4.66.2
+# removes Pillow dependency
+torch==2.2.0 --extra-index-url https://download.pytorch.org/whl/cpu
+
+OR
+
+Make Environment
+
+#cpu only torch and other reqiurements
+pip install --extra-index-url https://download.pytorch.org/whl/cpu -r requirements_offline.txt
+
+
+#run ingest.py
+python3 -m app.ingestion.ingest --data-dir ./data --index-dir ./faiss_index --embedding-model sentence-transformers/all-MiniLM-L6-v2
+
+#LOCAL LLM (OPTIONAL)
+export LOCAL_LLM_PATH=/path/to/local/hf-model
+
+
+#start backend
+uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+#start frontend(in other terminal)
+streamlit run ui/app.py
+
+
+
+
+
+
+#Optional) download a local LLM and set LOCAL_LLM_PATH env var to its path.
+Start backend:	./start_api.sh
+Start UI:	./start_ui.sh
+

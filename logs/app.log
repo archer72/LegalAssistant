@@ -1,0 +1,265 @@
+2025-11-17 16:29:36 | INFO     | ingest | Loading documents...
+2025-11-17 16:29:36 | INFO     | ingest | Loaded 1 documents. Chunking...
+2025-11-17 16:29:36 | INFO     | ingest | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 16:29:36 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 16:29:36 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 16:29:41 | INFO     | ingest | Encoding 1 chunks locally...
+2025-11-17 16:29:42 | INFO     | ingest | Index saved to ./faiss_index
+2025-11-17 16:34:05 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 16:34:05 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 16:34:08 | ERROR    | api | Failed to initialize retriever: Can't get attribute 'Document' on <module '__mp_main__' from '/home/yogesh/Desktop/v1/offline_law_assistant_full/venv/bin/uvicorn'>
+2025-11-17 17:33:12 | INFO     | ingest | Loading documents...
+2025-11-17 17:33:12 | INFO     | ingest | Loaded 1 documents. Chunking...
+2025-11-17 17:33:12 | INFO     | ingest | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 17:33:12 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 17:33:12 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 17:33:16 | INFO     | ingest | Encoding 1 chunks locally...
+2025-11-17 17:33:17 | INFO     | ingest | Index successfully created at: ./faiss_index
+2025-11-17 17:33:17 | INFO     | ingest | ✓ No pickle used — safe for multiprocessing & reloads.
+2025-11-17 17:33:33 | INFO     | api | Initializing retriever...
+2025-11-17 17:33:33 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-17 17:33:33 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-17 17:33:33 | INFO     | retriever | Loaded 1 document chunks.
+2025-11-17 17:33:33 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 17:33:33 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 17:33:33 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 17:33:36 | INFO     | api | Retriever initialized successfully.
+2025-11-17 17:33:36 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-17 17:47:20 | INFO     | ingest | Loading documents...
+2025-11-17 22:16:20 | INFO     | ingest | Loading documents...
+2025-11-17 22:16:20 | INFO     | ingest | Loaded 1 documents. Chunking...
+2025-11-17 22:16:20 | INFO     | ingest | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 22:16:20 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 22:16:20 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 22:16:29 | INFO     | ingest | Encoding 1 chunks locally...
+2025-11-17 22:16:31 | INFO     | ingest | Index successfully created at: ./faiss_index
+2025-11-17 22:16:31 | INFO     | ingest | ✓ No pickle used — safe for multiprocessing & reloads.
+2025-11-17 22:22:14 | INFO     | ingest | Loading documents...
+2025-11-17 22:22:39 | INFO     | ingest | Loaded 14 documents. Chunking...
+2025-11-17 22:22:39 | INFO     | ingest | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 22:22:39 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 22:22:39 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 22:22:45 | INFO     | ingest | Encoding 235 chunks locally...
+2025-11-17 22:23:11 | INFO     | ingest | Index successfully created at: ./faiss_index
+2025-11-17 22:23:11 | INFO     | ingest | ✓ No pickle used — safe for multiprocessing & reloads.
+2025-11-17 22:28:17 | INFO     | api | Initializing retriever...
+2025-11-17 22:28:17 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-17 22:28:17 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-17 22:28:17 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-17 22:28:17 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 22:28:17 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 22:28:17 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 22:28:20 | INFO     | api | Retriever initialized successfully.
+2025-11-17 22:28:20 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-17 23:02:38 | INFO     | api | Initializing retriever...
+2025-11-17 23:02:38 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-17 23:02:38 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-17 23:02:38 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-17 23:02:38 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:02:38 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 23:02:38 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:02:41 | INFO     | api | Retriever initialized successfully.
+2025-11-17 23:02:41 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-17 23:03:40 | INFO     | api | Initializing retriever...
+2025-11-17 23:03:40 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-17 23:03:40 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-17 23:03:40 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-17 23:03:40 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:03:40 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 23:03:40 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:03:46 | INFO     | api | Retriever initialized successfully.
+2025-11-17 23:03:46 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-17 23:04:00 | INFO     | api | Initializing retriever...
+2025-11-17 23:04:00 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-17 23:04:00 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-17 23:04:00 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-17 23:04:00 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:04:00 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 23:04:00 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:04:05 | INFO     | api | Retriever initialized successfully.
+2025-11-17 23:04:05 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-17 23:11:57 | INFO     | api | Initializing retriever...
+2025-11-17 23:11:57 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-17 23:11:57 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-17 23:11:57 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-17 23:11:57 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:11:57 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 23:11:57 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:12:03 | INFO     | api | Retriever initialized successfully.
+2025-11-17 23:12:03 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-17 23:12:30 | INFO     | api | Initializing retriever...
+2025-11-17 23:12:30 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-17 23:12:30 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-17 23:12:30 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-17 23:12:30 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:12:30 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 23:12:30 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:12:33 | INFO     | api | Retriever initialized successfully.
+2025-11-17 23:12:33 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-17 23:13:42 | INFO     | api | Initializing retriever...
+2025-11-17 23:13:42 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-17 23:13:42 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-17 23:13:42 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-17 23:13:42 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:13:42 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-17 23:13:42 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-17 23:13:52 | INFO     | api | Retriever initialized successfully.
+2025-11-17 23:13:52 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-18 18:01:11 | INFO     | ingest | Loading documents...
+2025-11-18 18:01:23 | INFO     | ingest | Loaded 14 documents. Chunking...
+2025-11-18 18:01:23 | INFO     | ingest | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 18:01:23 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-18 18:01:23 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 18:01:28 | INFO     | ingest | Encoding 235 chunks locally...
+2025-11-18 18:01:52 | INFO     | ingest | Index successfully created at: ./faiss_index
+2025-11-18 18:01:52 | INFO     | ingest | ✓ No pickle used — safe for multiprocessing & reloads.
+2025-11-18 18:04:42 | INFO     | api | Initializing retriever...
+2025-11-18 18:04:42 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-18 18:04:42 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-18 18:04:42 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-18 18:04:42 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 18:04:42 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-18 18:04:42 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 18:04:45 | INFO     | api | Retriever initialized successfully.
+2025-11-18 18:04:45 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-18 18:04:47 | INFO     | api | Initializing retriever...
+2025-11-18 18:04:47 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-18 18:04:47 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-18 18:04:47 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-18 18:04:47 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 18:04:47 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-18 18:04:47 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 18:04:51 | INFO     | api | Retriever initialized successfully.
+2025-11-18 18:04:51 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-18 18:37:44 | INFO     | api | Initializing retriever...
+2025-11-18 18:37:44 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-18 18:37:44 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-18 18:37:44 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-18 18:37:44 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 18:37:44 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-18 18:37:44 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 18:37:47 | INFO     | api | Retriever initialized successfully.
+2025-11-18 18:37:47 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-18 18:38:34 | INFO     | api | Initializing retriever...
+2025-11-18 18:38:34 | INFO     | retriever | Loading FAISS index from: faiss_index/faiss.index
+2025-11-18 18:38:34 | INFO     | retriever | Loading metadata JSON: faiss_index/docs.json
+2025-11-18 18:38:34 | INFO     | retriever | Loaded 235 document chunks.
+2025-11-18 18:38:34 | INFO     | retriever | Using offline embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 18:38:34 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-18 18:38:34 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 18:38:37 | INFO     | api | Retriever initialized successfully.
+2025-11-18 18:38:37 | WARNING  | api | LOCAL_LLM_PATH not set. Running WITHOUT LLM generation.
+2025-11-18 23:34:34 | INFO     | ingest | Loading documents...
+2025-11-18 23:39:18 | INFO     | ingest | Loading documents...
+2025-11-18 23:39:29 | INFO     | ingest | Loaded 14 documents. Chunking...
+2025-11-18 23:39:29 | INFO     | ingest | Aggregating metadata per source...
+2025-11-18 23:39:29 | INFO     | ingest | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 23:39:29 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-18 23:39:29 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 23:39:34 | INFO     | ingest | Encoding 1358 chunks locally...
+2025-11-18 23:40:31 | INFO     | ingest | Index saved to ./faiss_index
+2025-11-18 23:43:33 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-18 23:43:33 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-18 23:43:33 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 23:43:48 | INFO     | api | Retriever initialized.
+2025-11-18 23:43:48 | WARNING  | api | LOCAL_LLM_PATH not set — running without generator.
+2025-11-18 23:51:26 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-18 23:51:26 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-18 23:51:26 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-18 23:51:31 | INFO     | api | Retriever initialized.
+2025-11-18 23:51:31 | INFO     | generator | [Generator] Loading model from /TinyLlama-1.1B-Chat-v1.0 (CPU)
+2025-11-18 23:51:31 | ERROR    | api | LLM load failed: Incorrect path_or_model_id: '/TinyLlama-1.1B-Chat-v1.0'. Please provide either the path to a local folder or the repo_id of a model on the Hub.
+2025-11-19 00:03:47 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-19 00:03:47 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 00:03:47 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 00:03:57 | INFO     | api | Retriever initialized.
+2025-11-19 00:03:57 | INFO     | generator | [Generator] Loading model from /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0 (CPU)
+2025-11-19 00:03:58 | ERROR    | api | LLM load failed: Using `low_cpu_mem_usage=True` or a `device_map` requires Accelerate: `pip install accelerate`
+2025-11-19 00:09:11 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-19 00:09:11 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 00:09:11 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 00:09:15 | INFO     | api | Retriever initialized.
+2025-11-19 00:09:15 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:09:15 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:16:03 | INFO     | ingest | Loading documents...
+2025-11-19 00:16:13 | INFO     | ingest | Loaded 14 documents. Chunking...
+2025-11-19 00:16:13 | INFO     | ingest | Aggregating metadata per source...
+2025-11-19 00:16:13 | INFO     | ingest | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 00:16:13 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 00:16:13 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 00:16:17 | INFO     | ingest | Encoding 1358 chunks locally...
+2025-11-19 00:17:15 | INFO     | ingest | Index saved to ./faiss_index
+2025-11-19 00:17:44 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-19 00:17:44 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 00:17:44 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 00:17:49 | INFO     | api | Retriever initialized.
+2025-11-19 00:17:49 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:17:49 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:22:00 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:22:00 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:22:06 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:22:06 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:22:08 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:22:08 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:22:08 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:22:09 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:22:09 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:22:09 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:22:10 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:22:10 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:23:28 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-19 00:23:28 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 00:23:28 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 00:23:31 | INFO     | api | Retriever initialized.
+2025-11-19 00:23:31 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:23:31 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:24:13 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-19 00:24:13 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 00:24:13 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 00:24:17 | INFO     | api | Retriever initialized.
+2025-11-19 00:24:17 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:24:18 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:27:21 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-19 00:27:21 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 00:27:21 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 00:27:25 | INFO     | api | Retriever initialized.
+2025-11-19 00:27:25 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:27:25 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:27:36 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-19 00:27:36 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 00:27:36 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 00:27:38 | INFO     | api | Retriever initialized.
+2025-11-19 00:27:38 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:27:39 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:27:59 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:27:59 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:28:09 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:28:09 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:28:12 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:28:12 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 00:30:25 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-19 00:30:25 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 00:30:25 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 00:30:37 | INFO     | api | Retriever initialized.
+2025-11-19 00:30:37 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 00:30:37 | ERROR    | api | LLM load failed: Error no file named pytorch_model.bin, tf_model.h5, model.ckpt.index or flax_model.msgpack found in directory /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0.
+2025-11-19 01:56:21 | INFO     | ingest | Loading documents...
+2025-11-19 01:56:31 | INFO     | ingest | Loaded 14 documents. Chunking...
+2025-11-19 01:56:31 | INFO     | ingest | Aggregating metadata per source...
+2025-11-19 01:56:31 | INFO     | ingest | Loading embedding model: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 01:56:31 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 01:56:31 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 01:56:35 | INFO     | ingest | Encoding 1358 chunks locally...
+2025-11-19 01:57:28 | INFO     | ingest | Index saved to ./faiss_index
+2025-11-19 01:57:45 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-19 01:57:45 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 01:57:45 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 01:57:48 | INFO     | api | Retriever initialized.
+2025-11-19 01:57:48 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+2025-11-19 01:58:40 | INFO     | api | Local LLM + cross-ref + summarizer loaded.
+2025-11-19 02:00:35 | INFO     | generator | [Generator] Generating response...
+2025-11-19 02:13:29 | INFO     | retriever | Loaded 1358 chunks.
+2025-11-19 02:13:29 | INFO     | OfflineEmbeddings | [OfflineEmbeddings] Loading sentence-transformers/all-MiniLM-L6-v2 on CPU
+2025-11-19 02:13:29 | INFO     | sentence_transformers.SentenceTransformer | Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-11-19 02:13:33 | INFO     | api | Retriever initialized.
+2025-11-19 02:13:33 | INFO     | generator | [Generator] Loading model from: /home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0

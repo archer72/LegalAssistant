@@ -1,0 +1,10 @@
+LOCAL_LLM_PATH=/home/yogesh/Desktop/v1/offline_law_assistant_full/TinyLlama-1.1B-Chat-v1.0
+
+#set path
+#export LOCAL_LLM_PATH="/home/yogesh/Desktop/v1/offline_law_assistant_full/phi-2"
+
+#permanent setup path
+#add this to ~/.bashrc
+#export LOCAL_LLM_PATH="/home/yogesh/Desktop/v1/offline_law_assistant_full/phi-2"
+#and 
+#source ~/.bashrc
